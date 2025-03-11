@@ -1,9 +1,9 @@
 ## Meeting 1: Sprint Kickoff & Requirement Clarification  
-**Date**: February 2, 2023 | 2:00-3:30 PM  
+**Date**: February 24, 2025 | 2:00-3:30 PM  
 **Attendees**:  
 Scrum Master: Zhan jiachen  
-Front end Engineer: Yu Jinghao
-Back end Engineer: Yuan Rui
+Frontend Engineer: Yu Jinghao
+Backend Engineer: Yuan Rui
 Test Engineer: Lu Yulin
 Document Engineer: Li Qifeng
 
@@ -39,19 +39,19 @@ Document Engineer: Li Qifeng
 
 4. **Technical Constraints**:  
    ⚠️ Payment gateway timeouts must be handled both frontend (UI) and backend (async jobs)  
-   ⚠️ Shared database schema must be finalized by October 4  
+   ⚠️ Shared database schema must be finalized by February 28  
 
 ### Action Items:
 | Task | Assignee | Due Date |  
 |------|----------|----------|  
-| Design database schema | Alice | Oct 3 |  
-| Create API documentation | Bob | Oct 4 |  
-| Implement map prototype | Emily | Oct 5 |  
+| Design database schema | Yu Jinghao | Feb 25 |  
+| Create API documentation | Yu Jinghao  Yuan Rui | Feb 26 |  
+| Implement map prototype | Yuan Rui | Feb 27 |  
 
 ---
 
 ## Meeting 2: Technical Design Review  
-**Date**: October 5, 2023 | 10:00-11:15 AM  
+**Date**: February 28, 2025 | 10:00-11:15 AM  
 
 ### Reviewed Components:
 1. **Database Schema**:  
@@ -78,7 +78,7 @@ Document Engineer: Li Qifeng
 ---
 
 ## Meeting 3: Cross-Team Sync  
-**Date**: October 9, 2023 | 3:00-3:45 PM  
+**Date**: March 5, 2025 | 3:00-3:45 PM  
 
 ### Progress Update:
 | Component | Status | Blockers |  
@@ -105,7 +105,7 @@ Document Engineer: Li Qifeng
 ---
 
 ## Meeting 4: Sprint Review Preparation  
-**Date**: October 12, 2023 | 2:00-3:00 PM  
+**Date**: March 9, 2025 | 2:00-3:00 PM  
 
 ### Demo Plan:  
 1. **User Journey**:  
