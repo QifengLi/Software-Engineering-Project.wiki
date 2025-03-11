@@ -2,9 +2,9 @@
 **Date**: February 24, 2025 | 2:00-3:30 PM  
 **Attendees**:  
 Scrum Master: Zhan jiachen  
-Frontend Engineer: Yu Jinghao
-Backend Engineer: Yuan Rui
-Test Engineer: Lu Yulin
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
 Document Engineer: Li Qifeng
 
 ### Agenda:
