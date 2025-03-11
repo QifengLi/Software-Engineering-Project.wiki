@@ -52,6 +52,12 @@ Document Engineer: Li Qifeng
 
 ## Meeting 2: Technical Design Review  
 **Date**: February 28, 2025 | 10:00-11:15 AM  
+**Attendees**:  
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng  
 
 ### Reviewed Components:
 1. **Database Schema**:  
@@ -79,6 +85,12 @@ Document Engineer: Li Qifeng
 
 ## Meeting 3: Cross-Team Sync  
 **Date**: March 5, 2025 | 3:00-3:45 PM  
+**Attendees**:  
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng
 
 ### Progress Update:
 | Component | Status | Blockers |  
@@ -106,6 +118,12 @@ Document Engineer: Li Qifeng
 
 ## Meeting 4: Sprint Review Preparation  
 **Date**: March 9, 2025 | 2:00-3:00 PM  
+**Attendees**:  
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng
 
 ### Demo Plan:  
 1. **User Journey**:  
